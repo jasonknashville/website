@@ -1,8 +1,8 @@
 {
   "source": "Freddie Mac Primary Mortgage Market Survey",
   "sourceUrl": "https://www.freddiemac.com/pmms",
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-03",
   "thirtyYear": 7.21,
-  "fifteenYear": 6.54,
-  "updatedAt": "2026-11-27T01:42:46.256Z"
+  "fifteenYear": 6.5,
+  "updatedAt": "2026-12-04T09:39:03.042Z"
 }
