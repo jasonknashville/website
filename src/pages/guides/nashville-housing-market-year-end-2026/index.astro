@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+const title = "Nashville’s Housing Market Is Slowing, but Prices Are Holding. What Does That Mean for 2027?";
+const description = "Nashville contracts are slowing, inventory is still ample, and mortgage rates are squeezing buying power. Here’s what buyers and sellers should watch entering 2027.";
+const publishedDate = '2026-12-28';
+const schema = {'@context':'https://schema.org','@type':'Article',headline:title,description,datePublished:publishedDate,dateModified:publishedDate,mainEntityOfPage:'https://jasonknashville.com/guides/nashville-housing-market-year-end-2026/',author:{'@type':'Person',name:'Jason Kaczmarski'},publisher:{'@type':'RealEstateAgent',name:'RE/MAX 1st Choice'}};
+---
+<BaseLayout title={title} description={description}>
+<script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+<article>
+<header class="hero"><div class="shell"><a href="/guides/">← All guides</a><p class="eyebrow">Nashville market guide</p><h1>{title}</h1><p class="dek">Fewer homes are coming onto the market. Fewer buyers are signing contracts. And the cost of borrowing is still making the two sides of the market difficult to bring together.</p><p class="byline">By Jason Kaczmarski · December 28, 2026 · 5 minute read</p></div></header>
+<div class="shell body">
+<p class="lead">One of the more interesting things about Nashville’s housing market as we close out 2026 is what hasn’t happened: prices have not fallen nearly as dramatically as the slowdown in activity might suggest.</p>
+<p>That doesn’t mean every neighborhood is holding its value, or that every seller can get last year’s price. It means that if you want to understand where this market is heading, it helps to look beyond closed sale prices and pay attention to what buyers are doing right now.</p>
+<h2>Fewer listings, fewer contracts, longer waits</h2>
+<p>A December 21 analysis of Realtracs single-family home data by Chris Barnhill compared the 30 days ending December 19 with the preceding 30 days across nine Middle Tennessee counties.</p>
+<div class="table-wrap"><table><caption>Single-family homes, nine-county Nashville area</caption><thead><tr><th scope="col">Metric</th><th scope="col">Prior 30 days</th><th scope="col">Latest 30 days</th></tr></thead><tbody>
+<tr><th scope="row">New listings</th><td>3,620</td><td>2,542</td></tr>
+<tr><th scope="row">New contracts</th><td>1,785</td><td>1,460</td></tr>
+<tr><th scope="row">Closed sales</th><td>1,892</td><td>1,702</td></tr>
+<tr><th scope="row">Avg. days to contract</th><td>64</td><td>74</td></tr>
+<tr><th scope="row">Months of supply</th><td>5.93</td><td>6.26</td></tr>
+<tr><th scope="row">Median sale price</th><td>$499,990</td><td>$500,000</td></tr>
+</tbody></table></div>
+<p><small>Source: <a href="https://propertyprofessortn.com/year-end-market-report-nashville-upper-cumberland-2026/">Chris Barnhill, December 21 year-end market report</a>, based on Realtracs.</small></p>
+<p>New listings fell nearly 30% and new contracts fell about 18%. The holiday season explains some of the drop, but the supply of available homes relative to the sale pace increased, and the average listing-to-contract time lengthened by ten days. The median sale price was virtually unchanged.</p>
+<p>In a separate <a href="https://www.granthammond.com/nashville-buyers-agent/">December 26 snapshot from Grant Hammond using Realtracs</a>, Nashville homes and condos had 3,918 active listings (down 4% month over month), 465 newly under contract (down 15%), and 6.6 months of supply (unchanged). His <a href="https://www.granthammond.com/market-analysis/nashville-housing-market/middle-tennessee-real-estate-market-update-november-2026/">November county analysis</a>, based on a December 22 data pull, put Davidson County at 8.24 months of supply.</p>
+<p>These are different geographic and property-type samples, not consecutive readings of the same dataset. But they point toward a similar challenge: less activity has not translated into a meaningful improvement in selling conditions.</p>
+<section class="callout"><p class="eyebrow">The distinction that matters</p><h2>Less competition does not necessarily mean more leverage for sellers.</h2><p>If the pool of active buyers shrinks along with the inventory, fewer competing listings may not make a home any easier to sell.</p></section>
+<h2>Mortgage rates are still changing what buyers can afford</h2>
+<p>The <a href="https://www.mba.org/news-and-research/newsroom/news/2026/12/23/mortgage-applications-decrease-in-latest-mba-weekly-survey">Mortgage Bankers Association’s December 23 report</a> showed that national purchase mortgage applications declined 6% from the previous week after seasonal adjustment and were 18% below the comparable week a year earlier on an unadjusted basis. Mortgage applications are not home purchases, but they are a useful early directional signal.</p>
+<p><a href="https://www.freddiemac.com/pmms/archive">Freddie Mac’s December 24 survey</a> put the national average 30-year fixed rate at 7.21%, up from 7.15% the previous week and 6.18% around the same time last year.</p>
+<p>Here’s what that difference looks like on a $500,000 home with 20% down and a 30-year fixed mortgage:</p>
+<div class="table-wrap"><table><caption>Illustrative monthly principal and interest</caption><thead><tr><th scope="col">Rate</th><th scope="col">Monthly payment</th></tr></thead><tbody><tr><th scope="row">6.18% (Dec. 2025)</th><td>$2,445</td></tr><tr><th scope="row">7.21% (Dec. 2026)</th><td>$2,718</td></tr><tr><th scope="row">Difference</th><td>+$273 / month</td></tr></tbody></table></div>
+<p>That’s around $3,280 more per year in principal and interest alone. Keeping the same payment and 20% down, the comparable purchase price today would be approximately $450,000 rather than $500,000 — about 10% less buying power.</p>
+<p><small>Illustrative financing calculation, not a lender quote. Excludes taxes, insurance, HOA fees, closing costs and other charges; actual rates and borrower qualifications vary.</small></p>
+<h2>What I would do as a seller</h2>
+<ul><li><strong>Price against today’s competition.</strong> Recent closed sales are helpful, but so are active listings, new contracts and nearby homes that have not sold.</li><li><strong>Look at the entire offer.</strong> A closing-cost contribution or rate buydown may help the right buyer, but compare its impact on your net proceeds with a price adjustment.</li><li><strong>Pay attention to the time before a contract.</strong> If showings and offers remain scarce, reassess the price, condition and presentation rather than simply waiting for spring.</li></ul>
+<h2>What I would do as a buyer</h2>
+<ul><li><strong>Compare payments, not just prices.</strong> Ask your lender to model different prices, rate options and legitimate seller credits.</li><li><strong>Look for negotiating opportunities.</strong> A home that has been available for a while may offer more flexibility, but days on market alone do not prove a seller will negotiate.</li><li><strong>Stay within a comfortable budget at today’s rate.</strong> A future refinance is a possibility, not something to assume when buying.</li></ul>
+<h2>The first signals I’ll watch in 2027</h2>
+<p>January usually brings back some activity after the holidays. What matters is whether the number of newly signed contracts improves relative to the number of available homes, and whether mortgage purchase demand strengthens for more than a week or two.</p>
+<p>I’ll also be watching whether Nashville-area builders carry their year-end financing and pricing incentives into January. An extension could signal that builders still need help converting buyers. It’s a question, not a verified change in those offers.</p>
+<p>My takeaway is not that the market is crashing, or that January will automatically fix it. The data show a market in which many homes are taking longer to find a buyer while the aggregate median price remains relatively steady in the latest rolling period. For both buyers and sellers, the most useful numbers are the ones that describe their particular neighborhood, competition and financial options.</p>
+<p>If you’re thinking about buying or selling in Middle Tennessee in 2027, I’m happy to help you put these numbers in context for your own situation. <a href="https://jasonk.remax.com/contact.php">Get in touch</a> or explore my <a href="/tools/">real estate planning tools</a>.</p>
+<p>Related: <a href="/guides/builders-finding-buyers-november-2026/">Builders May Be Finding the Buyers. Here’s Why Nashville Resale Sellers Should Care.</a></p>
+<p><small>Market statistics are snapshots with different coverage and reporting periods; they do not establish the value of an individual home. Holiday activity is seasonal, and mortgage rates, inventory and incentives can change quickly.</small></p>
+</div></article>
+</BaseLayout>
+<style>
+.shell{width:min(calc(100% - 2rem),790px);margin-inline:auto}.hero{background:var(--mist);padding:clamp(4rem,9vw,8rem) 0;border-bottom:1px solid var(--line)}.hero h1{max-width:19ch;margin:1rem 0}.hero a{color:var(--muted)}.dek{font-size:1.28rem;color:var(--muted)}.byline{font-size:.85rem;color:var(--muted)}.body{padding:clamp(3rem,7vw,6rem) 0}.body p,.body ul{font-size:1.08rem;line-height:1.7}.body .lead{font-size:1.32rem;font-weight:500}.body h2{font-size:clamp(1.9rem,3.4vw,2.55rem);margin:3.5rem 0 1rem}.body li{margin-bottom:.6rem}.callout{padding:clamp(2rem,5vw,3rem);background:var(--navy-900);color:white;margin:3rem 0}.callout h2{margin:.4rem 0 1rem}.callout p{color:rgba(255,255,255,.82)}.table-wrap{overflow-x:auto;margin:1.5rem 0}.table-wrap table{width:100%;border-collapse:collapse;font-size:.96rem;background:white}.table-wrap caption{text-align:left;font-weight:700;padding:.75rem 0}.table-wrap th,.table-wrap td{padding:.65rem .55rem;text-align:left;border-bottom:1px solid var(--line)}.table-wrap thead th{color:white;background:var(--navy-900)}.table-wrap td{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
